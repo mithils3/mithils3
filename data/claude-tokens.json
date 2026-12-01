@@ -1,19 +1,19 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "window": [
   "2026-08-23",
-  "2026-11-29"
+  "2026-11-30"
  ],
- "sessions": 901,
- "projects": 35,
- "turns": 322202,
- "tool_calls": 382160,
- "tokens": 44259602338,
+ "sessions": 908,
+ "projects": 36,
+ "turns": 323530,
+ "tool_calls": 383475,
+ "tokens": 44432967261,
  "totals": {
-  "input_tokens": 1085308,
-  "output_tokens": 284285907,
-  "cache_creation_input_tokens": 1535706306,
-  "cache_read_input_tokens": 42438524817
+  "input_tokens": 1088336,
+  "output_tokens": 285151308,
+  "cache_creation_input_tokens": 1540684745,
+  "cache_read_input_tokens": 42606042872
  },
  "peak": {
   "date": "2026-11-02",
@@ -612,9 +612,15 @@
   },
   {
    "date": "2026-11-29",
-   "tokens": 105884135,
-   "cum": 44259602338,
-   "turns": 978
+   "tokens": 149962245,
+   "cum": 44303680448,
+   "turns": 1232
+  },
+  {
+   "date": "2026-11-30",
+   "tokens": 129286813,
+   "cum": 44432967261,
+   "turns": 1074
   }
  ]
 }
